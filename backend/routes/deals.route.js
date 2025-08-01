@@ -7,6 +7,6 @@ router.post('/create', createDeal);
 router.get('/get', getDeals);
 router.put('/update/:id', updateDeal);
 router.delete('/delete/:id', deleteDeal);
-router.get('/:id', getDealById);
+router.get('/get/:id', getDealById);
 
 export default router;
