@@ -1,6 +1,7 @@
 import express from 'express';
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
+import dealsRoutes from './routes/deals.route.js';
 
 
 // Load environment variables from .env file
@@ -11,6 +12,9 @@ const app = express();
 
 // Middleware
 app.use(express.json());
+
+// Routes
+app.use('/api/deals', dealsRoutes);
 
 // // Connect to MongoDB
 mongoose.connect(process.env.MONGO)
