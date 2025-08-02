@@ -17,7 +17,6 @@ const dealSchema = new mongoose.Schema({
   },
   image: {
     type: String,
-    required: true
   },
   features: {
     type: [String], 
